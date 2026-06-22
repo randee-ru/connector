@@ -1,0 +1,27 @@
+Randee Connector (randee.connector)
+===================================
+
+Это Bitrix-модуль для подключения Randee Builder к CMS.
+
+Установка:
+
+1. Скопируйте `payload/local/modules/randee.connector/` в `/local/modules/randee.connector/`
+2. В админке Bitrix откройте:
+   `/bitrix/admin/settings.php?mid=randee.connector&lang=ru`
+3. Задайте `api_key`
+4. Используйте endpoint:
+   `/local/modules/randee.connector/tools/connector.php`
+
+Поддерживаемые действия:
+
+- ping
+- iblocks.list
+- iblock.schema
+- elements.list
+- element.get
+
+Сборка ZIP:
+
+```bash
+zip -r randee-connector-module-v0.3.1.zip package.json payload
+```
